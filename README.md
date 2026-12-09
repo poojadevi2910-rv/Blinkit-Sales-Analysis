@@ -51,11 +51,4 @@ A comprehensive Power BI data analytics project that analyzes sales performance,
 * **Visuals Used:** KPI Cards, Line Chart, Donut Chart, Funnel Chart, Matrix, Bar Charts
 * **Techniques:** DAX Measures, Dynamic Slicers & Page Navigation
 
----
 
-## 📁 Repository Structure
-
-```text
-├── Blinkit_Analysis.pbix      # Power BI project file
-├── blinkit_analysis.png       # Dashboard preview screenshot
-└── README.md                  # Project documentation
